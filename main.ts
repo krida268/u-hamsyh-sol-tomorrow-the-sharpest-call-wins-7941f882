@@ -1,0 +1,2 @@
+const call: string = "SOL closes tomorrow near $65.50 (range $64–67): the bounce off Dec 3's $62.35 crash low is relief inside a downtrend, with sellers capping every push at the $70.7 lower-high zone. A daily close above $71.50 invalidates the call.";
+const { mkdirSync: makeDir, writeFileSync: writeOut } = await import("node:fs"); const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; makeDir(outDir, { recursive: true }); writeOut(outDir + "/entry.txt", call, "utf8");
